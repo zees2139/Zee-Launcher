@@ -1,0 +1,37 @@
+{
+  "editorVersion": 2,
+  "controls": [
+    {
+      "id": "btn_jump",
+      "name": "Jump",
+      "position": {
+        "x": 0.85,
+        "y": 0.72
+      },
+      "size": {
+        "width": 64,
+        "height": 64
+      },
+      "keycodes": [
+        32
+      ],
+      "opacity": 0.85
+    },
+    {
+      "id": "btn_inv",
+      "name": "Inventory",
+      "position": {
+        "x": 0.5,
+        "y": 0.9
+      },
+      "size": {
+        "width": 56,
+        "height": 44
+      },
+      "keycodes": [
+        69
+      ],
+      "opacity": 0.85
+    }
+  ]
+}
