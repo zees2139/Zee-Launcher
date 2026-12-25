@@ -1,0 +1,28 @@
+{
+  "version": 8,
+  "mControlDataList": [
+    {
+      "name": "JUMP",
+      "dynamicX": "0.85",
+      "dynamicY": "0.75",
+      "width": 60,
+      "height": 60,
+      "keycodes": [
+        32
+      ],
+      "opacity": 0.8
+    },
+    {
+      "name": "SNEAK",
+      "dynamicX": "0.12",
+      "dynamicY": "0.78",
+      "width": 55,
+      "height": 55,
+      "keycodes": [
+        340
+      ],
+      "isToggle": "true",
+      "opacity": 0.8
+    }
+  ]
+}
